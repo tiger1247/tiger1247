@@ -54,7 +54,7 @@ Through **ConceptX**, I share short walkthroughs of open-source tools and show h
 
 | Team | What I built |
 | --- | --- |
-| **Wipro** | Treasury workflows connecting Python services, React interfaces and data pipelines for financial reconciliation. |
+| **Wipro (client is meta)** | Treasury workflows connecting Python services, React interfaces and data pipelines for financial reconciliation. |
 | **Caledon Technologies** | A reservation platform that kept rates and availability in sync across travel sites. I used Redis caching and idempotent webhooks to handle traffic spikes and retries. |
 | **Tracxn** | An in-house CRM that routed leads to the right sales teams and automatically reassigned them when ownership changed. |
 
