@@ -2,7 +2,9 @@
 
 I’m Rishav, a senior full-stack engineer at **Wipro (client is meta)** working on treasury software. In travel tech, I worked on a deceptively simple problem. How do you retry a failed booking request without reserving the same car twice?
 
-I work with **Python, Flask, React, MySQL, MongoDB, Redis and AWS**. My side projects focus on tools you can run locally.
+I design **reliable distributed systems** with event-driven microservices, Kafka, APIs, caching and distributed storage. My work in **ML and AI systems** covers recommendation and ranking, LLM serving, RAG, vector search and AI agents, with a focus on evaluation, safety and observability.
+
+My side projects focus on tools you can run locally.
 
 Through **ConceptX**, I share short walkthroughs of open-source tools and show how to run them on your own machine.
 
