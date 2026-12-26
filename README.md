@@ -1,6 +1,6 @@
 ![Rishav Kumar, Senior Software Engineer working across full-stack development, distributed systems and applied AI](assets/rishav.svg)
 
-I’m Rishav, a senior full-stack engineer at **Wipro** working on treasury software. In travel tech, I worked on a deceptively simple problem. How do you retry a failed booking request without reserving the same car twice?
+I’m Rishav, a senior full-stack engineer at **Wipro (client is meta)** working on treasury software. In travel tech, I worked on a deceptively simple problem. How do you retry a failed booking request without reserving the same car twice?
 
 I work with **Python, Flask, React, MySQL, MongoDB, Redis and AWS**. My side projects focus on tools you can run locally.
 
