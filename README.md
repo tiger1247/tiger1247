@@ -8,7 +8,7 @@ Through **ConceptX**, I share short walkthroughs of open-source tools and show h
 
 ## Featured projects
 
-[Desktop tools](#desktop-tools-and-media) · [Data and automation](#data-and-automation) · [Websites](#websites-and-applications) · [Practice and forks](#practice-projects-and-forks) · [Engineering work](#engineering-work)
+[Desktop tools](#desktop-tools-and-media) · [Data and automation](#data-and-automation) · [Engineering work](#engineering-work)
 
 <a href="https://github.com/tiger1247/job-alert"><img width="49%" src="assets/job-alert.svg" alt="Job Alert — 150 company boards" title="Job Alert"></a> <a href="https://github.com/tiger1247/pdfdrop"><img width="49%" src="assets/pdfdrop.svg" alt="PDFDrop — 16 offline tools" title="PDFDrop"></a>
 
@@ -44,45 +44,11 @@ Through **ConceptX**, I share short walkthroughs of open-source tools and show h
 
 **[EasyToRecord](https://github.com/tiger1247/Python-EasyToRecord)** · Manage vendors, inventory, purchases, sales and reports with Flask and MongoDB.
 
-<a href="https://github.com/tiger1247/Scraping-using-Selenium-python"><img width="49%" src="assets/scraping-using-selenium-python.svg" alt="Routes — Rental search automation" title="Routes"></a> <a href="https://github.com/tiger1247/Web-Scraping-Car-Dealer-website"><img width="49%" src="assets/web-scraping-car-dealer-website.svg" alt="Dealer listings — Car listings to Excel" title="Dealer listings"></a>
+### App directory
 
-**[Routes](https://github.com/tiger1247/Scraping-using-Selenium-python)** · Automate a car rental search in a Python notebook.
-
-**[Dealer listings](https://github.com/tiger1247/Web-Scraping-Car-Dealer-website)** · Collect dealership listings with Beautiful Soup and pandas and export to Excel.
-
-### Websites and applications
-
-<a href="https://github.com/tiger1247/tiger1247.github.io"><img width="49%" src="assets/tiger1247.github.io.svg" alt="Nudge4 — Windows app directory" title="Nudge4"></a> <a href="https://github.com/tiger1247/admission-portal"><img width="49%" src="assets/admission-portal.svg" alt="Admissions — Postgraduate applications" title="Admissions"></a>
+<a href="https://github.com/tiger1247/tiger1247.github.io"><img width="49%" src="assets/tiger1247.github.io.svg" alt="Nudge4 — Windows app directory" title="Nudge4"></a>
 
 **[Nudge4](https://github.com/tiger1247/tiger1247.github.io)** · Browse the Nudge4 website for Windows applications.
-
-**[Admissions](https://github.com/tiger1247/admission-portal)** · Explore the postgraduate program application portal.
-
-<a href="https://github.com/tiger1247/Transkers"><img width="49%" src="assets/transkers.svg" alt="Transkers — Company website" title="Transkers"></a> <a href="https://github.com/tiger1247/metalpack-website"><img width="49%" src="assets/metalpack-website.svg" alt="Metalpack — Industrial projects" title="Metalpack"></a>
-
-**[Transkers](https://github.com/tiger1247/Transkers)** · Browse the Transkers corporate website.
-
-**[Metalpack](https://github.com/tiger1247/metalpack-website)** · Explore the Metalpack industrial services and projects site.
-
-<a href="https://github.com/tiger1247/Gala"><img width="49%" src="assets/gala.svg" alt="Gala — Metalpack site and media" title="Gala"></a> <a href="https://github.com/tiger1247/client-website"><img width="49%" src="assets/client-website.svg" alt="Client website — Metalpack pages" title="Client website"></a>
-
-**[Gala](https://github.com/tiger1247/Gala)** · View the Metalpack site variant with its project image library.
-
-**[Client website](https://github.com/tiger1247/client-website)** · Browse the standalone HTML pages for services, projects and contact information.
-
-### Practice projects and forks
-
-<a href="https://github.com/tiger1247/myappsample"><img width="49%" src="assets/myappsample.svg" alt="My App Sample — HTML and JavaScript" title="My App Sample"></a> <a href="https://github.com/tiger1247/Hello-World"><img width="49%" src="assets/hello-world.svg" alt="Hello World — First steps with GitHub" title="Hello World"></a>
-
-**[My App Sample](https://github.com/tiger1247/myappsample)** · Explore a small HTML and JavaScript project with a login page.
-
-**[Hello World](https://github.com/tiger1247/Hello-World)** · An introductory GitHub repository.
-
-<a href="https://github.com/tiger1247/Web-Scraping-Job-Site-with-Python-Selenium"><img width="49%" src="assets/web-scraping-job-site-with-python-selenium.svg" alt="Job listings — Selenium notebook" title="Job listings"></a> <a href="https://github.com/tiger1247/NoPixel-minigame"><img width="49%" src="assets/nopixel-minigame.svg" alt="NoPixel — Browser minigame" title="NoPixel"></a>
-
-**[Job listings](https://github.com/tiger1247/Web-Scraping-Job-Site-with-Python-Selenium)** (fork) · Explore a fork of a Python job listing scraper with CSV output.
-
-**[NoPixel](https://github.com/tiger1247/NoPixel-minigame)** (fork) · Explore a fork of the NoPixel browser minigame.
 
 ## Engineering work
 
